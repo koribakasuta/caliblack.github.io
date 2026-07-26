@@ -1,0 +1,32 @@
+body{
+    background-color: beige;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 20;
+}
+h1{
+    color: darkgreen;
+}
+h2{
+    color:green;
+}
+nav{
+    background-color: darkgreen;
+    padding: 20px;
+}
+nav a {
+    color:beige;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.project{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 4px solid darkgreen;
+}
+.project-tag{
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
